@@ -52,9 +52,7 @@ I'm a software engineering student who likes turning ideas into things people ca
 | 📄 **PYQ Finder** | Search and bulk-download previous year question papers by course code, with OCR-based smart naming | Node.js · Express · OCR |
 | 💪 **Fitness Club Website** | Gym site with a scroll-driven canvas hero and AI helper | HTML · CSS · JS · Netlify |
 
-> 📌 Pin your best 4 to 6 repos on your profile so they appear right below this section.
 
----
 
 ## 📊 GitHub Stats
 
