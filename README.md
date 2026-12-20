@@ -1,47 +1,125 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=130&color=111412&text=Aashutosh%20Rana&fontColor=a3e635&fontSize=44&fontAlign=50&fontAlignY=50&stroke=2a2f2b&strokeWidth=2" alt="Aashutosh Rana" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=111412&text=Aashutosh%20Rana&fontColor=a3e635&fontSize=46&fontAlign=50&fontAlignY=50&stroke=2a2f2b&strokeWidth=2" width="100%" />
 
-[![Portfolio](https://img.shields.io/badge/portfolio-aashutoshrana.netlify.app-111412?style=flat-square&labelColor=2a2f2b&color=a3e635&logo=netlify&logoColor=white)](https://aashutoshrana.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-kumar--aashutosh--rana-111412?style=flat-square&labelColor=2a2f2b&color=a3e635&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-aashutosh-rana-92080b312/)
+### Software Engineering · Full-Stack Development · Applied ML
+
+Building practical software, interactive web experiences, and exploring machine learning.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-a3e635?style=flat-square&logo=linkedin&logoColor=111412)](https://www.linkedin.com/in/kumar-aashutosh-rana-92080b312/)
 
 </div>
 
-## About
+---
 
-Software engineering student at VIT-AP with a background in Java and React. I design and build web applications with a focus on interactive, scroll-driven interfaces, and I am developing machine learning skills through a football analytics platform that predicts match outcomes and player transfers.
+## About Me
 
-Currently seeking SDE internship opportunities.
+I'm a Computer Science student at **VIT-AP University**, interested in building software that solves practical problems.
 
-## Stack
+- Interested in full-stack development, backend engineering, and applied machine learning.
+- Enjoy building interactive interfaces and working across the application stack.
+- Exploring how machine learning models work, from fundamentals to practical applications.
+- Currently looking for **Software Development Engineering (SDE) internship opportunities**.
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,nodejs,tailwind,sqlite,git&theme=dark" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, SQLite, Git" />
-
-## Projects
-
-**[Grand Line Portfolio](https://aashutoshrana.netlify.app/)**
-A One Piece themed personal portfolio. React, Vite.
-
-**3D Motorcycle Portfolio**
-A portfolio where a motorbike rides through your journey as you scroll. Built as a reusable 3D portfolio template. HTML, CSS, JavaScript, GSAP, ScrollTrigger.
-
-**PitchLab**
-Premier League match and transfer prediction, with Elo ratings and form features behind a Next.js site. Python, scikit-learn, Next.js, Tailwind.
-
-**VyaparPlus AI**
-Offline-first payment tracking for small shopkeepers. Sales are logged by voice, and incoming bank SMS messages are matched to mark them paid. Python, SQLite, React Native.
-
-**PYQ Finder**
-Search previous year question papers by course code and bulk-download them, with OCR-based file naming. Node.js, Express.
-
-**Fitness Club Website**
-A gym site with a scroll-driven canvas hero. HTML, CSS, JavaScript, Netlify.
-
-## GitHub
+## Tech Stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aashutoshrana&show_icons=true&hide_border=true&bg_color=111412&title_color=a3e635&icon_color=a3e635&text_color=c9d1c9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashutoshrana&layout=compact&hide_border=true&bg_color=111412&title_color=a3e635&text_color=c9d1c9" alt="Most used languages" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js,ts" />
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,express" />
+
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite,git,github,postman,vite" />
+
+</div>
+
+---
+
+## Featured Projects
+
+### 01 · PitchLab
+**Football Analytics & Prediction Platform**
+
+A Premier League analytics platform exploring match outcome and player transfer predictions using statistical features and machine learning.
+
+- Elo-based team ratings and recent-form features.
+- Machine learning models for match predictions.
+- Next.js interface for exploring predictions and analytics.
+
+`Python` `Scikit-learn` `Next.js` `Tailwind CSS`
+
+### 02 · VyaparPlus AI
+**Offline-First Payment Tracking**
+
+A payment tracking application designed for small shopkeepers, combining voice-based sales entry with automated payment matching.
+
+- Record sales through voice input.
+- Match incoming bank SMS messages against pending payments.
+- SQLite-based local storage for offline-first functionality.
+
+`Python` `SQLite` `React Native`
+
+### 03 · 3D Motorcycle Portfolio
+**Scroll-Driven 3D Web Experience**
+
+A reusable portfolio template where a motorcycle travels through a visual journey as the user scrolls.
+
+- Canvas-based visual experience.
+- Scroll-triggered animations and transitions.
+- GSAP and ScrollTrigger for animation control.
+
+`HTML` `CSS` `JavaScript` `GSAP`
+
+### 04 · PYQ Finder
+**Previous Year Question Paper Search**
+
+A tool to find and download previous year question papers using course codes, with OCR-assisted file naming.
+
+- Search papers using course codes.
+- Bulk-download available question papers.
+- OCR-based document identification and naming.
+
+`Node.js` `Express` `OCR`
+
+### 05 · Fitness Club Website
+**Interactive Gym Website**
+
+A fitness website featuring a scroll-driven canvas hero section and interactive visual elements.
+
+- Canvas-based scrolling animation.
+- Responsive web interface.
+- Smooth interactive transitions.
+
+`HTML` `CSS` `JavaScript`
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aashutoshrana&show_icons=true&hide_border=true&bg_color=111412&title_color=a3e635&icon_color=a3e635&text_color=c9d1c9&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashutoshrana&layout=compact&hide_border=true&bg_color=111412&title_color=a3e635&text_color=c9d1c9" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aashutoshrana&hide_border=true&background=111412&ring=a3e635&fire=a3e635&currStreakLabel=a3e635&sideLabels=c9d1c9&dates=888888" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Building, learning, and improving one project at a time.*
 
 </div>
